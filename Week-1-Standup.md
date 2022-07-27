@@ -15,3 +15,27 @@ Wednesday:
 * Started on Java programming with Git Bash and Eclipse IDE.
 * Will learn more about Git and topics that were not discussed yesterday.
 * Blockers: Having issues with pushing and pulling to and from GitHub.
+
+Thursday:
+> Hunter-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
+> Solomon-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
+> Dustin-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
+> Saumik-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
+> Alejandro-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
+
+
