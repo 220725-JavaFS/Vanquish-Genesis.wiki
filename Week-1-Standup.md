@@ -21,18 +21,22 @@ Thursday:
 > > 1. Yesterday:
 > > 2. Blockers:
 > > 3. Today:
+
 > Solomon-
 > > 1. Yesterday:
 > > 2. Blockers:
 > > 3. Today:
+
 > Dustin-
 > > 1. Yesterday:
 > > 2. Blockers:
 > > 3. Today:
+
 > Saumik-
 > > 1. Yesterday:
 > > 2. Blockers:
 > > 3. Today:
+
 > Alejandro-
 > > 1. Yesterday:
 > > 2. Blockers:
