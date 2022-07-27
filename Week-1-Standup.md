@@ -18,8 +18,8 @@ Wednesday:
 
 Thursday:
 > Hunter-
-> > 1. Yesterday:
-> > 2. Blockers:
+> > 1. Yesterday: Setup Project0 and initialized repository. 
+> > 2. Blockers: I got stuck trying to initialize in the wrong folder.
 > > 3. Today:
 
 > Solomon-
