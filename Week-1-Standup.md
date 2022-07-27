@@ -11,3 +11,7 @@ Tuesday:
 * There were no blockers.
 
 Wednesday:
+* Started Wiki for Daily Stand Up and worked on Readme file. 
+* Started on Java programming with Git Bash and Eclipse IDE.
+* Will learn more about Git and topics that were not discussed yesterday.
+* Blockers: Having issues with pushing and pulling to and from GitHub.
