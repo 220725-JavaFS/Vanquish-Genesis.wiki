@@ -18,7 +18,7 @@ Wednesday:
 
 Thursday:
 > Hunter-
-> > 1. Yesterday: Setup Project0 and initialized repository. 
+> > 1. Yesterday: Setup Project0 and initialized repository. Started on Java programming with the 8 primitive types, and loops.
 > > 2. Blockers: I got stuck trying to initialize in the wrong folder. But corrected with help.
 > > 3. Today:
 
