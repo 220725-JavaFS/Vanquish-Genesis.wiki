@@ -33,13 +33,37 @@ Thursday:
 > > 3. Today:
 
 > Saumik-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: Thought up ideas for possible projects. Learned about Hackerrank and created an account. Learned about Hello World in Java and how to create it using Eclipse.
+> > 2. Blockers: Having issues with hackerrank codes and possible arrangement of answers. Either over thought or under thought answers. Having issues fully understanding proper terminology for different Java concepts. I will have to review all notes to fully imprint information in my head.
+> > 3. Today: Think up possible use cases for my project0 and structure that I would like for the program to follow.
 
 > Alejandro-
 > > 1. Yesterday: Started brainstorming ideas for project0. set up a hackerrank account, looked into maven documentation 
 > > 2. Blockers: Had troubles accessing my revature email. Was able to fix it this morning
 > > 3. Today: Continue my research on project 0. Going to start on Week 1 coding challenge
 
+Friday:
+> Hunter-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:
 
+> Solomon-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
+
+> Dustin-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
+
+> Saumik-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+
+> Alejandro-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
