@@ -38,8 +38,8 @@ Thursday:
 > > 3. Today:
 
 > Alejandro-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: Started brainstorming ideas for project0. set up a hackerrank account, looked into maven documentation 
+> > 2. Blockers: Had troubles accessing my revature email. Was able to fix it this morning
+> > 3. Today: Continue my research on project 0. Going to start on Week 1 coding challenge
 
 
