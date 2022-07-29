@@ -59,9 +59,9 @@ Friday:
 > > 3. Today:
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Worked on Java Concepts like Constructors and Class and Inheritance and etc.
+> > 2. Blockers: Stuck on how to actualize the code of the outline for the project0.
+> > 3. Today: Finish Arrays and Demos and work on Timesheets and Project Use cases.
 
 > Alejandro-
 > > 1. Yesterday: 
