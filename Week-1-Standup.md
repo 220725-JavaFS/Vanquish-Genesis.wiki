@@ -28,9 +28,9 @@ Thursday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: Completed hacker rank challenges. Learned classes, objects, methods, constructors, variable scope, inheritence, and arrays.  Created my rough project outline.
-> > 2. Blockers: I had no blockers.
-> > 3. Today: Coninue arrays and more.  
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:  
 
 > Saumik-
 > > 1. Yesterday: Thought up ideas for possible projects. Learned about Hackerrank and created an account. Learned about Hello World in Java and how to create it using Eclipse.
@@ -54,9 +54,9 @@ Friday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: Completed hacker rank challenges. Learned classes, objects, methods, constructors, variable scope, inheritence, and arrays.  Created my rough project outline.
+> > 2. Blockers: I had no blockers.
+> > 3. Today: Learn more about arrays.
 
 > Saumik-
 > > 1. Yesterday: Worked on Java Concepts like Constructors and Class and Inheritance and etc.
