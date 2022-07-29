@@ -49,9 +49,9 @@ Friday:
 > > 3. Today: Work on project, learn more about inheritance and building classes
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: Went over classes, methods, scopes, inheritance, arrays, 
+> > 2. Blockers: Trying to incorporate these into my project
+> > 3. Today: Work on project, java
 
 > Dustin-
 > > 1. Yesterday: Completed hacker rank challenges. Learned classes, objects, methods, constructors, variable scope, inheritence, and arrays.  Created my rough project outline.
