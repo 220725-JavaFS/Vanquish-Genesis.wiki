@@ -20,7 +20,7 @@ Thursday:
 > Hunter-
 > > 1. Yesterday: Setup Project0 and initialized repository. Started on Java programming with the 8 primitive types, basic math operations, and loops.
 > > 2. Blockers: I got stuck trying to initialize git-bash local repository in the wrong folder. But corrected with help from instructor.
-> > 3. Today:
+> > 3. Today: Learned about classes, inheritance, and overloading methods
 
 > Solomon-
 > > 1. Yesterday:
