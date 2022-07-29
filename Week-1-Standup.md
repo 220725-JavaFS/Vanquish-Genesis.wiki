@@ -28,7 +28,7 @@ Thursday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: Learned classes, objects, methods, constructors, variable scope, inheritence, and arrays.  Created my rough project outline.
+> > 1. Yesterday: Completed hacker rank challenges. Learned classes, objects, methods, constructors, variable scope, inheritence, and arrays.  Created my rough project outline.
 > > 2. Blockers: I had no blockers.
 > > 3. Today: Coninue arrays and more.  
 
