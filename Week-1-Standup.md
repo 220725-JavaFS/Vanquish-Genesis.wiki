@@ -44,9 +44,9 @@ Thursday:
 
 Friday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Learned about classes, methods, overloading, inheritance
+> > 2. Blockers: No blockers
+> > 3. Today: Work on project, learn more about inheritance and building classes
 
 > Solomon-
 > > 1. Yesterday:
