@@ -64,6 +64,6 @@ Friday:
 > > 3. Today: Finish Arrays and Demos and work on Timesheets and Project Use cases.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Almost completed all hacker rank challenges, Went over how to make constructors and went over one of the OOP pillars (Inheritance)
+> > 2. Blockers: N/A
+> > 3. Today: Will continue to go over arrays and during the weekend work on project0 and do some hackerrank
