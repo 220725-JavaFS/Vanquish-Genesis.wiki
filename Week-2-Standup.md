@@ -1,8 +1,8 @@
 Monday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Went over 3 Tiered Architecture and Maven. very fun!
+> > 2. Blockers: no blockers
+> > 3. Today: 1v1's QC, and update my project to the latest and greatest lesson
 
 > Solomon-
 > > 1. Yesterday:
