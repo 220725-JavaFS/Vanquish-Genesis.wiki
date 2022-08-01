@@ -5,9 +5,9 @@ Monday:
 > > 3. Today: 1v1's QC, and update my project to the latest and greatest lesson
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: Went over different string methods and scanner class. Created a pet adoption application
+> > 2. Blockers: Making sure I reference the right variables and methods in my project
+> > 3. Today: Learn how to combine all the concepts 
 
 > Dustin-
 > > 1. Yesterday: 
