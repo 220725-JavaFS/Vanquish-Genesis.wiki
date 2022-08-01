@@ -10,9 +10,9 @@ Monday:
 > > 3. Today: Learn how to combine all the concepts 
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: Learned the 3 tier design pattern, memory, and strings.
+> > 2. Blockers: No blockers
+> > 3. Today:  QC, quiz, and more learning!  
 
 > Saumik-
 > > 1. Yesterday: Worked on Tier 2 on Maven and Strings. Also created many Packages for Project0.
