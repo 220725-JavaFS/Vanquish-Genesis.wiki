@@ -17,6 +17,15 @@ Wednesday:
 * Blockers: Having issues with pushing and pulling to and from GitHub.
 
 Thursday:
+* Yesterday: Setup Project0 and initialized repository. Started on Java programming with the 8 primitive types, basic math operations, and loops.
+* Blockers: No blockers
+* Today: Work on project, learn more about inheritance and building classes
+
+Friday:
+* Yesterday: Learned about classes, methods, overloading, inheritance, hackerrank challenges
+* Blockers: Stuck on how to actualize the code of the outline for the project0.
+* Today: Work on project, learn more about inheritance and building classes
+
 > Hunter-
 > > 1. Yesterday: Setup Project0 and initialized repository. Started on Java programming with the 8 primitive types, basic math operations, and loops.
 > > 2. Blockers: I got stuck trying to initialize git-bash local repository in the wrong folder. But corrected with help from instructor.
@@ -28,9 +37,9 @@ Thursday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: Learned about classes, methods, overloading, inheritance.
+> > 2. Blockers: No blockers.
+> > 3. Today: Work on project, learn more about inheritance and building classes.
 
 > Saumik-
 > > 1. Yesterday: Thought up ideas for possible projects. Learned about Hackerrank and created an account. Learned about Hello World in Java and how to create it using Eclipse.
