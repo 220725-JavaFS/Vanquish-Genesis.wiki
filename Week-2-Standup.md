@@ -20,9 +20,9 @@ Monday:
 > > 3. Today: Work on inputting code into the Packages to test out if everything at least runs.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Went over StringBuilder, StringBuffer, and Three-Tiered Architecture 
+> > 2. Blockers: N/A
+> > 3. Today: Looking forward to today's lesson and QC
 
 Tuesday:
 > Hunter-
