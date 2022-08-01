@@ -1,8 +1,12 @@
 Monday:
+* Yesterday: 3 Tiered Architecture, Maven, string methods, scanner, memory
+* Blockers: referencing variables and methods, assigning packages
+* Today: 1v1's QC, quiz, project work, 
+
 > Hunter-
-> > 1. Yesterday: Went over 3 Tiered Architecture and Maven. very fun!
+> > 1. Yesterday: 3 Tiered Architecture, Maven. 
 > > 2. Blockers: no blockers
-> > 3. Today: 1v1's QC, and update my project to the latest and greatest lesson
+> > 3. Today: 1v1's QC, quiz, project work, 
 
 > Solomon-
 > > 1. Yesterday: Went over different string methods and scanner class. Created a pet adoption application
