@@ -15,9 +15,9 @@ Monday:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Worked on Tier 2 on Maven and Strings. Also created many Packages for Project0.
+> > 2. Blockers: Not sure how to correctly assign Packages.
+> > 3. Today: Work on inputting code into the Packages to test out if everything at least runs.
 
 > Alejandro-
 > > 1. Yesterday: 
