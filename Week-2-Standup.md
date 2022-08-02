@@ -35,9 +35,9 @@ Tuesday:
 
 Tuesday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Quiz, 1v1, QC, worked on project
+> > 2. Blockers: no blockers
+> > 3. Today: Project work, and new concepts! Adding more methods and expanding on user account classes to project
 
 > Solomon-
 > > 1. Yesterday: Reviewed for quiz, 1 on 1s , and QC. Worked on outline for Project 0
