@@ -50,9 +50,9 @@ Tuesday:
 > > 3. Today:  making progress on my project, 1 on 1, starting next section in curriculum.
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: QC's, 1 on 1 Interviews, and Quiz.
+> > 2. Blockers: Work on interview skills and test anxiety.
+> > 3. Today: Continue 1 on 1 Interviews, Continue on Training Goals, and Work on Project0
 
 > Alejandro-
 > > 1. Yesterday: 
