@@ -4,7 +4,7 @@ Monday:
 * Today: 1v1's QC, quiz, project work, 
 
 Tuesday:
-* QC, quiz, 1 on 1's, project work.
+* Yesterday: QC, quiz, 1 on 1's, project work.
 * Blockers: 
 * Today:  making progress on project, 1 on 1, starting next section in curriculum.
 
