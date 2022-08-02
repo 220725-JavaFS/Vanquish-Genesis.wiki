@@ -3,6 +3,11 @@ Monday:
 * Blockers: referencing variables and methods, assigning packages
 * Today: 1v1's QC, quiz, project work, 
 
+Tuesday:
+* QC, quiz, 1 on 1's, project work.
+* Blockers: 
+* Today:  making progress on project, 1 on 1, starting next section in curriculum.
+
 > Hunter-
 > > 1. Yesterday: 3 Tiered Architecture, Maven. 
 > > 2. Blockers: no blockers
@@ -40,9 +45,9 @@ Tuesday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: QC, quiz, 1 on 1's, project work.
+> > 2. Blockers: no blockers.
+> > 3. Today:  making progress on my project, 1 on 1, starting next section in curriculum.
 
 > Saumik-
 > > 1. Yesterday: 
