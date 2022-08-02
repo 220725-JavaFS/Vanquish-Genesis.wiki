@@ -71,9 +71,9 @@ Weds:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: project work, cloud computing, AWS, Databases, SQL, DBeaver
+> > 2. Blockers: none
+> > 3. Today:  more DBeaver
 
 > Saumik-
 > > 1. Yesterday: 
