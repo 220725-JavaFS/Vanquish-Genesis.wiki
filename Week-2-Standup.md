@@ -40,9 +40,9 @@ Tuesday:
 > > 3. Today: 
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: Reviewed for quiz, 1 on 1s , and QC. Worked on outline for Project 0
+> > 2. Blockers: Still need to review on some concepts from QC
+> > 3. Today: Continue with lectures and curriculum.
 
 > Dustin-
 > > 1. Yesterday: QC, quiz, 1 on 1's, project work.
