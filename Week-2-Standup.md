@@ -55,9 +55,9 @@ Tuesday:
 > > 3. Today: 
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Worked on project0, created menu for command line, and added packages 
+> > 2. Blockers: N/A
+> > 3. Today: continue working on project0, add more services and controllers for my project
 
 Weds:
 > Hunter-
