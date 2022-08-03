@@ -10,9 +10,11 @@ Tuesday:
 
 Wednesday:
 * Yesterday: Worked on projects, started training on Postgre and DBeaver.
-* Blockers:
-* Today:
+* Blockers: AWS account creation issues, resolved with Instructor help
+* Today: More SQL and Database lessons. 
 
+Individual Standup
+Monday:
 > Hunter-
 > > 1. Yesterday: 3 Tiered Architecture, Maven. 
 > > 2. Blockers: no blockers
