@@ -8,6 +8,11 @@ Tuesday:
 * Blockers: 
 * Today:  making progress on project, 1 on 1, starting next section in curriculum.
 
+Wednesday:
+* Yesterday:
+* Blockers:
+* Today:
+
 > Hunter-
 > > 1. Yesterday: 3 Tiered Architecture, Maven. 
 > > 2. Blockers: no blockers
@@ -73,7 +78,7 @@ Weds:
 > Dustin-
 > > 1. Yesterday: project work, cloud computing, AWS, Databases, SQL, DBeaver
 > > 2. Blockers: none
-> > 3. Today:  more DBeaver
+> > 3. Today:  more DBeaver, foreign keys, primary keys.
 
 > Saumik-
 > > 1. Yesterday: 
