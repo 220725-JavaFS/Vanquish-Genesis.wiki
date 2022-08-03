@@ -81,9 +81,9 @@ Weds:
 > > 3. Today:  more DBeaver, foreign keys, primary keys.
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Worked on Project0, downloaded DBeaver using Scoop, learned AWS and Cloud Computing.
+> > 2. Blockers: Project structure was not understandable so restarted project with new structure.
+> > 3. Today: Learn more concepts of SQL and relationships and work on Project0.
 
 > Alejandro-
 > > 1. Yesterday: 
