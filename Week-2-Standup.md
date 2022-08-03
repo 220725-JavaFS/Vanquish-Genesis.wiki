@@ -5,11 +5,11 @@ Monday:
 
 Tuesday:
 * Yesterday: QC, quiz, 1 on 1's, project work.
-* Blockers: 
+* Blockers: No blockers today.
 * Today:  making progress on project, 1 on 1, starting next section in curriculum.
 
 Wednesday:
-* Yesterday:
+* Yesterday: Worked on projects, started training on Postgre and DBeaver.
 * Blockers:
 * Today:
 
