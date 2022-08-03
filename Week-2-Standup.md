@@ -60,9 +60,9 @@ Tuesday:
 > > 3. Today: Continue 1 on 1 Interviews, Continue on Training Goals, and Work on Project0
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Continued working on project0, Went over QC and 1 on 1
+> > 2. Blockers: N/A
+> > 3. Today: Made menu options CLI
 
 Weds:
 > Hunter-
