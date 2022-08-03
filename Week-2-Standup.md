@@ -68,9 +68,9 @@ Tuesday:
 
 Weds:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Worked on project. Set up menus for accounts 
+> > 2. Blockers: Couldnt create AWS account. resolved with Instructor help.
+> > 3. Today: More SQL Data base, table relationships, joins, and primary/foreign keys
 
 > Solomon-
 > > 1. Yesterday: Learned about AWS, MYSQL postgre, and created a database
