@@ -71,9 +71,9 @@ Weds:
 > > 3. Today: 
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: Learned about AWS, MYSQL postgre, and created a database
+> > 2. Blockers: none
+> > 3. Today: Referencing multiple databases
 
 > Dustin-
 > > 1. Yesterday: project work, cloud computing, AWS, Databases, SQL, DBeaver
