@@ -103,9 +103,9 @@ Weds:
 
 Thursday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Sql queries, creating tables, manipulating tables, finished all project code minus the queries
+> > 2. Blockers: no blockers
+> > 3. Today: Project work, Sql database interactions
 
 > Solomon-
 > > 1. Yesterday:
