@@ -13,6 +13,11 @@ Wednesday:
 * Blockers: AWS account creation issues, resolved with Instructor help
 * Today: More SQL and Database lessons. 
 
+Thursday:
+* Yesterday: Project Work, more SQL/DBeaver, joins, multiplicity, cardinality, primary and foreign keys, normalization. 
+* Blockers: No blockers
+* Today: More DBeaver/SQL?
+
 Individual Standup
 Monday:
 > Hunter-
@@ -104,9 +109,9 @@ Thursday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: Project work, more SQL/DBeaver, joins, multiplicity, cardinality, primary and foreign keys, normalization. 
+> > 2. Blockers: No blockers
+> > 3. Today: More SQL/DBeaver?
 
 > Saumik-
 > > 1. Yesterday: 
