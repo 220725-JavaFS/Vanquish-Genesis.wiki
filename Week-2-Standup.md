@@ -97,9 +97,9 @@ Weds:
 > > 3. Today: Learn more concepts of SQL and relationships and work on Project0.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: make a AWS account, creating SQL tables
+> > 2. Blockers: N/A
+> > 3. Today: constraints, cardinality/multiplicity
 
 Thursday:
 > Hunter-
@@ -123,9 +123,9 @@ Thursday:
 > > 3. Today: Work on Project0 and learn how to connect to DB.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: restructured packages on project0 
+> > 2. Blockers: N/A
+> > 3. Today: add a way to store accounts on project0 and learn how to connect DB
 
 Friday:
 > Hunter-
