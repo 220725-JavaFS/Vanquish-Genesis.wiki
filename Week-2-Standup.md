@@ -10,12 +10,12 @@ Tuesday:
 
 Wednesday:
 * Yesterday: Worked on projects, started training on Postgre and DBeaver.
-* Blockers: AWS account creation issues, resolved with Instructor help
+* Blockers: AWS account creation issues, resolved with Instructor help.  re-working of project organization.
 * Today: More SQL and Database lessons. 
 
 Thursday:
 * Yesterday: Project Work, more SQL/DBeaver, joins, multiplicity, cardinality, primary and foreign keys, normalization. 
-* Blockers: No blockers
+* Blockers: 
 * Today: More DBeaver/SQL?
 
 Individual Standup
