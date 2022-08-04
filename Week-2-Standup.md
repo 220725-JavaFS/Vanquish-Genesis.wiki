@@ -20,6 +20,7 @@ Thursday:
 * Blockers: 
 * Today: More DBeaver/SQL?
 
+
 * ***Individual Standups***
 
 Monday:
