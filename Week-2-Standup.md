@@ -118,9 +118,9 @@ Thursday:
 > > 3. Today: More SQL/DBeaver?
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Worked on Project, learned about relationships and normalization, and programmed into DBeaver.
+> > 2. Blockers: Video Recording issues in RevPro Dashboard.
+> > 3. Today: Work on Project0 and learn how to connect to DB.
 
 > Alejandro-
 > > 1. Yesterday: 
