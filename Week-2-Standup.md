@@ -139,7 +139,7 @@ Friday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
+> > 1. Yesterday: Set operations, scalar / aggregate, transaction properties, isolation problems / levels
 > > 2. Blockers: 
 > > 3. Today: 
 
