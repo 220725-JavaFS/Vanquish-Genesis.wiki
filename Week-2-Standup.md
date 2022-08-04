@@ -1,4 +1,5 @@
 * ***GROUP STANDUPS***
+
 Monday:
 * Yesterday: 3 Tiered Architecture, Maven, string methods, scanner, memory
 * Blockers: referencing variables and methods, assigning packages
@@ -20,6 +21,7 @@ Thursday:
 * Today: More DBeaver/SQL?
 
 * ***Individual Standups***
+
 Monday:
 > Hunter-
 > > 1. Yesterday: 3 Tiered Architecture, Maven. 
