@@ -20,6 +20,11 @@ Thursday:
 * Blockers: Videos were down
 * Today: More DBeaver/SQL?
 
+Friday:
+* Yesterday: Set operations, scalar / aggregate, transaction properties, isolation problems / levels, JDBC, Abstraction, exceptions and errors.
+* Blockers:
+* Today: Connecting and interacting with our databases through Java.
+
 
 * ***Individual Standups***
 
@@ -139,9 +144,9 @@ Friday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: Set operations, scalar / aggregate, transaction properties, isolation problems / levels, JDBC, Abstraction, exceptions and errors,
+> > 1. Yesterday: Set operations, scalar / aggregate, transaction properties, isolation problems / levels, JDBC, Abstraction, exceptions and errors.
 > > 2. Blockers: none
-> > 3. Today: more on connecting our databases and interacting with them through java.
+> > 3. Today: Connecting and interacting with our databases through Java.
 
 > Saumik-
 > > 1. Yesterday: 
