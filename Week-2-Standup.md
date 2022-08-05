@@ -139,9 +139,9 @@ Friday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: Set operations, scalar / aggregate, transaction properties, isolation problems / levels
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Set operations, scalar / aggregate, transaction properties, isolation problems / levels, JDBC, Abstraction, exceptions and errors,
+> > 2. Blockers: none
+> > 3. Today: more on connecting our databases and interacting with them through java.
 
 > Saumik-
 > > 1. Yesterday: 
