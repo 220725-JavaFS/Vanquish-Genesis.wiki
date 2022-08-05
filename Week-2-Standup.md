@@ -149,9 +149,9 @@ Friday:
 > > 3. Today: Connecting and interacting with our databases through Java.
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Went over Connection with Database and Java Application Interface (JDBC) and learned a lot of information about SQL and Aggregates.
+> > 2. Blockers: Go over all notes to refamiliarize myself with content from yesterday.
+> > 3. Today: Try to absorb all information that is being taught today and look into another method of connecting to Database with Project0.
 
 > Alejandro-
 > > 1. Yesterday: 
