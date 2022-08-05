@@ -154,6 +154,6 @@ Friday:
 > > 3. Today: Try to absorb all information that is being taught today and look into another method of connecting to Database with Project0.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: created connection to db on project0, created DB for project
+> > 2. Blockers: N/A
+> > 3. Today: setting up how to set and get info from DB for project0
