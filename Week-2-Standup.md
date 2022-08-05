@@ -17,7 +17,7 @@ Wednesday:
 
 Thursday:
 * Yesterday: Project Work, more SQL/DBeaver, joins, multiplicity, cardinality, primary and foreign keys, normalization. 
-* Blockers: 
+* Blockers: Videos were down
 * Today: More DBeaver/SQL?
 
 
@@ -108,9 +108,9 @@ Thursday:
 > > 3. Today: Project work, Sql database interactions
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: Learned about different types of DML commands, normalization, scalar and aggregate function
+> > 2. Blockers: video recordings
+> > 3. Today: Connecting database to project 0
 
 > Dustin-
 > > 1. Yesterday: Project work, more SQL/DBeaver, joins, multiplicity, cardinality, primary and foreign keys, normalization. 
