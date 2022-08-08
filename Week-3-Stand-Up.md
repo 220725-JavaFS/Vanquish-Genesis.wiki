@@ -14,10 +14,10 @@ Monday:
 > > 2. Blockers: database relationships
 > > 3. Today:  quiz, project work
 
-> Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+>Saumik-
+> > 1. Yesterday: Worked on DBeaver and Eclipse connections and worked on project. Learned about Errors and Exceptions.
+> > 2. Blockers: Issues with Database connectivity and program direction in Project0.
+> > 3. Today: Will Take quiz, individual interviews, and work on finishing project requirements.
 
 > Alejandro-
 > > 1. Yesterday: 
