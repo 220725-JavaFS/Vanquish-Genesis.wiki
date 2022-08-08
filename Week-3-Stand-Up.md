@@ -11,7 +11,7 @@ Monday:
 
 > Dustin-
 > > 1. Yesterday: Handling exceptions, DAO design pattern, PL/pgSQL, 4 pillars of OOP, Java Abstraction, 
-> > 2. Blockers: database relationships
+> > 2. Blockers: database relationships, logging in, database interaction through java.
 > > 3. Today:  quiz, project work
 
 >Saumik-
