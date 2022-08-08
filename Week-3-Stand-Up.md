@@ -10,9 +10,9 @@ Monday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: Handling exceptions, DAO design pattern, PL/pgSQL, 4 pillars of OOP, Java Abstraction, 
+> > 2. Blockers: database relationships
+> > 3. Today:  quiz, project work
 
 > Saumik-
 > > 1. Yesterday: 
