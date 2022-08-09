@@ -41,9 +41,9 @@ Tuesday:
 > > 3. Today: 
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: quiz, 1 on 1's, project work, studying notes.
+> > 2. Blockers: no blockers, but need to learn how to encode passwords
+> > 3. Today: threading, project work
 
 > Dustin-
 > > 1. Yesterday: quiz, 1 on 1's, project work
