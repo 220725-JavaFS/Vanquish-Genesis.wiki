@@ -5,9 +5,9 @@ Monday:
 > > 3. Today: 
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: 4 pillars and how to implement DAO
+> > 2. Blockers: getting data to pull from my tables
+> > 3. Today: project work, review notes
 
 > Dustin-
 > > 1. Yesterday: Handling exceptions, DAO design pattern, PL/pgSQL, 4 pillars of OOP, Java Abstraction, 
