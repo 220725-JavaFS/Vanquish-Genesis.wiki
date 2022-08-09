@@ -1,4 +1,14 @@
 Monday:
+* Yesterday: Handling exceptions, DAO design pattern, PL/pgSQL, 4 pillars of OOP, Java Abstraction, 
+* Blockers: database interaction on projects,
+* Today: Project work, quiz, 1 on 1's
+
+Tuesday:
+* Yesterday: quiz, 1 on 1's, project work
+* Blockers:
+* Today:
+
+
 > Hunter-
 > > 1. Yesterday: 
 > > 2. Blockers: 
@@ -12,7 +22,7 @@ Monday:
 > Dustin-
 > > 1. Yesterday: Handling exceptions, DAO design pattern, PL/pgSQL, 4 pillars of OOP, Java Abstraction, 
 > > 2. Blockers: database relationships, logging in, database interaction through java.
-> > 3. Today:  quiz, project work
+> > 3. Today:  quiz, 1 on 1's, project work
 
 >Saumik-
 > > 1. Yesterday: Worked on DBeaver and Eclipse connections and worked on project. Learned about Errors and Exceptions.
@@ -36,9 +46,9 @@ Tuesday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: quiz, 1 on 1's, project work
+> > 2. Blockers: updating database records / tables
+> > 3. Today:  ?
 
 > Saumik-
 > > 1. Yesterday: 
