@@ -51,9 +51,9 @@ Tuesday:
 > > 3. Today:  ?
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Performed 1-on-1 interviews, completed a quiz, and got my project0 mostly completed.
+> > 2. Blockers: Finding a way to implement a password security setting and getting information based on certain users.
+> > 3. Today: Work on finalizing my project and learning any lesson plans that are scheduled for today.
 
 > Alejandro-
 > > 1. Yesterday: 
