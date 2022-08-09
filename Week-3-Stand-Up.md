@@ -10,9 +10,9 @@ Tuesday:
 
 
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: DAO implementation, abstraction, and the 4 pillars
+> > 2. Blockers: no blockers
+> > 3. Today: project work, study notes for 1 on 1.
 
 > Solomon-
 > > 1. Yesterday: 4 pillars and how to implement DAO
