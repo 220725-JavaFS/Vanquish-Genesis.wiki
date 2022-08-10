@@ -11,8 +11,13 @@ Sprint Retrospectives
 * ***Individual***
 > Hunter-
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
+Yes and No. I feel that I did things in the correct order, and I organized that part well, but when originally designing it out, I left out some important structures that would be needed to implement all features. This caused me to have to restructure my application multiple times.
+
 * ***- What things that I tried really worked well for me during the project?*** 
+The java code itself. Something clicked and I was able to solve any logic problem on the spot. I had a lot of fun thinking up different ways to get the code to work in the way desired.
+
 * ***- What happened during the Sprint that I didn't expect?*** 
+
 * ***- How can I make the next Sprint better?***
 
 > Solomon-
