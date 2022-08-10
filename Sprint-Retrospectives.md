@@ -42,8 +42,12 @@ Sprint Retrospectives
 * Start design around requirements and code till I get those completed, then work on the additional features.
 
 > Alejandro-
-* ***- Was I organized in my approach to completing Sprint tasks?*** 
-* ***- What things that I tried really worked well for me during the project?*** 
-* ***- What happened during the Sprint that I didn't expect?*** 
-* ***- How can I make the next Sprint better?***
+* ***- Was I organized in my approach to completing Sprint tasks? 
+*"Not as much as i would have liked to. I would have preferred to spend more time on the design phase and strictly get the requirements done before * implementing any other features.
+* ***- What things that I tried really worked well for me during the project? 
+*"After understanding clearly the DAO and the Services implementation, and how my Java code communicated with my Database. I was able to reduce a lot of redundant code. 
+* ***- What happened during the Sprint that I didn't expect? 
+*"During the development phase - I initially had problems with user validation, and the relationships with my database tables.  
+* ***- How can I make the next Sprint better?
+*"Spend more time on requirements, analytics, and design phase before jumping to writing code.
 
