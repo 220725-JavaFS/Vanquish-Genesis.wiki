@@ -5,9 +5,13 @@ Monday:
 
 Tuesday:
 * Yesterday: quiz, 1 on 1's, project work
-* Blockers:
-* Today:
+* Blockers: updating project database records.
+* Today: Threads, Collection API, Iterable and Iterator, Comparable and Comparator, Lambdas
 
+Wednesday:
+* Yesterday: Threads, Collection API, Iterable and Iterator, Comparable and Comparator, Lambdas.
+* Blockers: 
+* Today: Project presentations, Sprint Retrospectives, next project introduction, more learning!
 
 > Hunter-
 > > 1. Yesterday: DAO implementation, abstraction, and the 4 pillars
@@ -72,9 +76,9 @@ Weds:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
+> > 1. Yesterday: Threads, Collection API, Iterable and Iterator, Comparable and Comparator, Lambdas.
 > > 2. Blockers: 
-> > 3. Today:  
+> > 3. Today: Project presentations, Sprint Retrospectives, next project introduction, more learning! 
 
 > Saumik-
 > > 1. Yesterday: 
