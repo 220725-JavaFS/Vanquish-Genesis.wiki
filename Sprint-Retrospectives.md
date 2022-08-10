@@ -1,5 +1,5 @@
 Sprint Retrospectives
-* ***GROUP***
+
 * - Was I organized in my approach to completing Sprint tasks? 
 * - What things that I tried really worked well for me during the project? 
 * - What happened during the Sprint that I didn't expect? 
