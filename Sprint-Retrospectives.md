@@ -10,16 +10,16 @@ Sprint Retrospectives
 
 * ***Individual***
 > Hunter-
-* - Was I organized in my approach to completing Sprint tasks? 
-* - What things that I tried really worked well for me during the project? 
-* - What happened during the Sprint that I didn't expect? 
-* - How can I make the next Sprint better?
+* ***- Was I organized in my approach to completing Sprint tasks?*** 
+* ***- What things that I tried really worked well for me during the project?*** 
+* ***- What happened during the Sprint that I didn't expect?*** 
+* ***- How can I make the next Sprint better?***
 
 > Solomon-
-* - Was I organized in my approach to completing Sprint tasks? 
-* - What things that I tried really worked well for me during the project? 
-* - What happened during the Sprint that I didn't expect? 
-* - How can I make the next Sprint better?
+* ***- Was I organized in my approach to completing Sprint tasks?*** 
+* ***- What things that I tried really worked well for me during the project?*** 
+* ***- What happened during the Sprint that I didn't expect?*** 
+* ***- How can I make the next Sprint better?***
 
 > Dustin-
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
@@ -32,14 +32,14 @@ What really helped me was just diving into the project without knowing exactly h
 * The next sprint I will focus first on the biggest goals first if possible, and bring the basics in later to polish it.
 
 > Saumik-
-* - Was I organized in my approach to completing Sprint tasks? 
-* - What things that I tried really worked well for me during the project? 
-* - What happened during the Sprint that I didn't expect? 
-* - How can I make the next Sprint better? 
+* ***- Was I organized in my approach to completing Sprint tasks?*** 
+* ***- What things that I tried really worked well for me during the project?*** 
+* ***- What happened during the Sprint that I didn't expect?*** 
+* ***- How can I make the next Sprint better?***
 
 > Alejandro-
-* - Was I organized in my approach to completing Sprint tasks? 
-* - What things that I tried really worked well for me during the project? 
-* - What happened during the Sprint that I didn't expect? 
-* - How can I make the next Sprint better?
+* ***- Was I organized in my approach to completing Sprint tasks?*** 
+* ***- What things that I tried really worked well for me during the project?*** 
+* ***- What happened during the Sprint that I didn't expect?*** 
+* ***- How can I make the next Sprint better?***
 
