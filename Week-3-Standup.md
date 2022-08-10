@@ -34,9 +34,9 @@ Wednesday:
 > > 3. Today: Will Take quiz, individual interviews, and work on finishing project requirements.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: created user log in for project 0
+> > 2. Blockers: N/A
+> > 3. Today: 1 on 1, take quiz and work on project 0
 
 Tuesday:
 > Hunter-
@@ -60,9 +60,9 @@ Tuesday:
 > > 3. Today: Work on finalizing my project and learning any lesson plans that are scheduled for today.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Owner is able to add players to my database
+> > 2. Blockers: N/A
+> > 3. Today: fix up project 0 and practice demoing presentation
 
 Weds:
 > Hunter-
