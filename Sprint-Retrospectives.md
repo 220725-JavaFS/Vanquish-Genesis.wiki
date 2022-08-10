@@ -33,9 +33,13 @@ Sprint Retrospectives
 
 > Saumik-
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
+* Yes at first but due to restarting the project quite a few times, that was thrown out the window.
 * ***- What things that I tried really worked well for me during the project?*** 
-* ***- What happened during the Sprint that I didn't expect?*** 
-* ***- How can I make the next Sprint better?***
+* Working on the SQL side and creating tables and manipulating them to what I need.
+* ***- What happened during the Sprint that I didn't expect?***
+* Forgetting about a requirement when designing a my project and not being able to implement it due to how the project was designed. 
+* ***- How can I make the next Sprint better?*** 
+* Start design around requirements and code till I get those completed, then work on the additional features.
 
 > Alejandro-
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
