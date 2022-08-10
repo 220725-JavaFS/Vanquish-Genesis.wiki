@@ -1,29 +1,41 @@
 Sprint Retrospectives
+***GROUP****
+* - Was I organized in my approach to completing Sprint tasks? 
+* - What things that I tried really worked well for me during the project? 
+* - What happened during the Sprint that I didn't expect? 
+* - How can I make the next Sprint better?
 
 
 
+
+***Individual***
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+* - Was I organized in my approach to completing Sprint tasks? 
+* - What things that I tried really worked well for me during the project? 
+* - What happened during the Sprint that I didn't expect? 
+* - How can I make the next Sprint better?
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+* - Was I organized in my approach to completing Sprint tasks? 
+* - What things that I tried really worked well for me during the project? 
+* - What happened during the Sprint that I didn't expect? 
+* - How can I make the next Sprint better?
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+* - Was I organized in my approach to completing Sprint tasks? 
+* - What things that I tried really worked well for me during the project? 
+* - What happened during the Sprint that I didn't expect? 
+* - How can I make the next Sprint better?
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+* - Was I organized in my approach to completing Sprint tasks? 
+* - What things that I tried really worked well for me during the project? 
+* - What happened during the Sprint that I didn't expect? 
+* - How can I make the next Sprint better? 
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+* - Was I organized in my approach to completing Sprint tasks? 
+* - What things that I tried really worked well for me during the project? 
+* - What happened during the Sprint that I didn't expect? 
+* - How can I make the next Sprint better?
 
