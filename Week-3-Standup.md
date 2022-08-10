@@ -48,7 +48,7 @@ Tuesday:
 > Dustin-
 > > 1. Yesterday: quiz, 1 on 1's, project work
 > > 2. Blockers: updating database records / tables
-> > 3. Today:  ?
+> > 3. Today:  Threads, Collection API, Iterable and Iterator, Comparable and Comparator, Lambdas
 
 > Saumik-
 > > 1. Yesterday: Performed 1-on-1 interviews, completed a quiz, and got my project0 mostly completed.
