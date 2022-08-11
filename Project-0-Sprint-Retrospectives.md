@@ -21,10 +21,10 @@ The java code itself. Something clicked and I was able to solve any logic proble
 * ***- How can I make the next Sprint better?***
 
 > Solomon-
-* ***- Was I organized in my approach to completing Sprint tasks?*** 
-* ***- What things that I tried really worked well for me during the project?*** 
-* ***- What happened during the Sprint that I didn't expect?*** 
-* ***- How can I make the next Sprint better?***
+* ***- Was I organized in my approach to completing Sprint tasks?*** No not really, I was trying to understand the terminology and how everything functioned. I should of created a layout beforehand on how to tackle this project
+* ***- What things that I tried really worked well for me during the project?*** re-watching demos and debugging
+* ***- What happened during the Sprint that I didn't expect?*** the more functionality I tried to insert the more confusing my code got
+* ***- How can I make the next Sprint better?*** Focus on project requirements and functionality
 
 > Dustin-
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
