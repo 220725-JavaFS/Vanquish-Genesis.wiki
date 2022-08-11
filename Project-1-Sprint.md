@@ -9,8 +9,6 @@
 * .
 * .
 * GOALS: Web app in java to access another project that interacts with database
-* .
-* .
 * create a custom object relational mapping (ORM) framework
 * be creative in your implementation of this framework.
 * minimum requirement for the custom ORM is to abstract JDBC boilerplate logic from the application which uses it.
