@@ -13,6 +13,11 @@ Wednesday:
 * Blockers: 
 * Today: Project presentations, Sprint Retrospectives, next project introduction, more learning!
 
+Thursday:
+* Yesterday: Presented Project 0 and Sprint Retrospective.
+* Blockers: Things that could have been made better or more fulfilled in Project 0. 
+* Today: Sprint Planning for Project 1.
+
 Friday: 
 * Yesterday:  Project assignments logback.XML file. Maven install. Reflections. Local date. Local time
 * Blockers: Not understand the new project architecture
