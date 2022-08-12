@@ -45,9 +45,9 @@ Friday:
 
 Tuesday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: quiz, 1 on 1's, project work
+> > 2. Blockers: no blockers
+> > 3. Today: Threading, collection APE, comparable and Comparator, Lambdas
 
 > Solomon-
 > > 1. Yesterday: quiz, 1 on 1's, project work, studying notes.
