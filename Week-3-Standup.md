@@ -107,9 +107,9 @@ Thursday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: project presentations, j unit, unit testing
+> > 2. Blockers: none
+> > 3. Today:  Project assignments logback.XML file. Maven install. Reflections. Local date. Local time
 
 > Saumik-
 > > 1. Yesterday: 
@@ -133,9 +133,9 @@ Friday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Project assignments logback.XML file. Maven install. Reflections. Local date / Local time
+> > 2. Blockers: none
+> > 3. Today: project architechture
 
 > Saumik-
 > > 1. Yesterday: 
