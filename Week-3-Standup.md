@@ -71,9 +71,9 @@ Tuesday:
 
 Weds:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Threading, collection API, comparable and Comparator, Lambdas
+> > 2. Blockers: No blockers
+> > 3. Today: Project presentations, Sprint retrospective.
 
 > Solomon-
 > > 1. Yesterday:
@@ -97,9 +97,9 @@ Weds:
 
 Thursday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Project presentations
+> > 2. Blockers: No blockers
+> > 3. Today: Project assignments logback.XML file. Maven install. Reflections. Local date. Local time
 
 > Solomon-
 > > 1. Yesterday:
@@ -123,9 +123,9 @@ Thursday:
 
 Friday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Project assignments logback.XML file. Maven install. Reflections. Local date. Local time
+> > 2. Blockers: No blockers
+> > 3. Today: Work on project architecture.
 
 > Solomon-
 > > 1. Yesterday:
