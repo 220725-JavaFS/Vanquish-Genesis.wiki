@@ -13,6 +13,11 @@ Wednesday:
 * Blockers: 
 * Today: Project presentations, Sprint Retrospectives, next project introduction, more learning!
 
+Friday: 
+* Yesterday:  Project assignments logback.XML file. Maven install. Reflections.
+* Blockers: Not understand the new project architecture
+* Today: Work on project layout. create repositories, project name and basic T3 packages.
+
 > Hunter-
 > > 1. Yesterday: DAO implementation, abstraction, and the 4 pillars
 > > 2. Blockers: no blockers
