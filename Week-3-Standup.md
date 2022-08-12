@@ -86,9 +86,9 @@ Weds:
 > > 3. Today: Project presentations, Sprint Retrospectives, next project introduction, more learning! 
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Finishing up Project0 for presentation.
+> > 2. Blockers: Connecting properly to Zoom without it crashing (May have to have Tim run program for me).
+> > 3. Today: Present out Project0 for critique.
 
 > Alejandro-
 > > 1. Yesterday: 
@@ -112,9 +112,9 @@ Thursday:
 > > 3. Today:  Project assignments logback.XML file. Maven install. Reflections. Local date. Local time
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Presented Project0.
+> > 2. Blockers: Not knowing how to implement a Calculation feature in Java.
+> > 3. Today: Learn today's topics.
 
 > Alejandro-
 > > 1. Yesterday: 
@@ -138,9 +138,9 @@ Friday:
 > > 3. Today: project architechture
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Learned about Maven functionalities, LogBack, Reflections, and receiving Project1.
+> > 2. Blockers: Unsure about how the project should be structured/ designed and all the properties that are required for Project1 requirements.
+> > 3. Today: Figure out first steps on Project1 and learn new topis from Trainer Tim.
 
 > Alejandro-
 > > 1. Yesterday: 
