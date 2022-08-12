@@ -14,7 +14,7 @@ Wednesday:
 * Today: Project presentations, Sprint Retrospectives, next project introduction, more learning!
 
 Friday: 
-* Yesterday:  Project assignments logback.XML file. Maven install. Reflections.
+* Yesterday:  Project assignments logback.XML file. Maven install. Reflections. Local date. Local time
 * Blockers: Not understand the new project architecture
 * Today: Work on project layout. create repositories, project name and basic T3 packages.
 
