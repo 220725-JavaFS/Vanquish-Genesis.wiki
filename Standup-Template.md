@@ -1,4 +1,28 @@
-Monday:
+* ***Group Standups***
+* Monday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+* Tuesday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+* Wednesday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+* Thursday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+* Friday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+
+
+* ***Individual Standups***
+* Monday:
 > Hunter-
 > > 1. Yesterday: 
 > > 2. Blockers: 
