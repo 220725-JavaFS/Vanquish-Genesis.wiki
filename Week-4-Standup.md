@@ -1,135 +1,153 @@
+* ***Group Standups***
+* Monday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+* Tuesday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+* Wednesday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+* Thursday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+* Friday:
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
+
+
+* ***Individual Standups***
 Monday:
+> Hunter-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Hunter-
+> Solomon-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Solomon-
+> Dustin-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:  
 
-Yesterday:
-Blockers:
-Today:
-Dustin-
+> Saumik-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Yesterday:
-Blockers:
-Today:
-Saumik-
+> Alejandro-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Alejandro-
-
-Yesterday:
-Blockers:
-Today:
 Tuesday:
+> Hunter-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Hunter-
+> Solomon-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Solomon-
+> Dustin-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:  
 
-Yesterday:
-Blockers:
-Today:
-Dustin-
+> Saumik-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Yesterday:
-Blockers:
-Today:
-Saumik-
+> Alejandro-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Alejandro-
-
-Yesterday:
-Blockers:
-Today:
 Weds:
+> Hunter-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Hunter-
+> Solomon-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Solomon-
+> Dustin-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:  
 
-Yesterday:
-Blockers:
-Today:
-Dustin-
+> Saumik-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Yesterday:
-Blockers:
-Today:
-Saumik-
+> Alejandro-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Alejandro-
-
-Yesterday:
-Blockers:
-Today:
 Thursday:
+> Hunter-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Hunter-
+> Solomon-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Solomon-
+> Dustin-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:  
 
-Yesterday:
-Blockers:
-Today:
-Dustin-
+> Saumik-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Yesterday:
-Blockers:
-Today:
-Saumik-
+> Alejandro-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Yesterday:
-Blockers:
-Today:
-Alejandro-
-
-Yesterday:
-Blockers:
-Today:
 Friday:
+> Hunter-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Hunter-
+> Solomon-
+> > 1. Yesterday:
+> > 2. Blockers:
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Solomon-
+> Dustin-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
-Yesterday:
-Blockers:
-Today:
-Dustin-
+> Saumik-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:
 
-Yesterday:
-Blockers:
-Today:
-Saumik-
-
-Yesterday:
-Blockers:
-Today:
-Alejandro-
-
-Yesterday:
-Blockers:
-Today:
+> Alejandro-
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today:
