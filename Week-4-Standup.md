@@ -22,7 +22,7 @@
 
 
 * ***Individual Standups***
-Monday:
+* Monday:
 > Hunter-
 > > 1. Yesterday: 
 > > 2. Blockers: 
