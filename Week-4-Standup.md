@@ -1,8 +1,8 @@
 * ***Group Standups***
 * Monday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Created Skeleton of Project 1 Design
+> > 2. Blockers: How to implement Design details.
+> > 3. Today: Quizzes, QC, and Interviews.
 * Tuesday:
 > > 1. Yesterday: 1-on-1, Quiz, and QC. 
 > > 2. Blockers: How to Start Project.
@@ -39,9 +39,9 @@
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Try to figure out how to start the project. Created a skeleton on what might be important of the design.
+> > 2. Blockers: Starting the project without references.
+> > 3. Today: Interviews, QC, and Quizzes.
 
 > Alejandro-
 > > 1. Yesterday: 
