@@ -65,9 +65,9 @@ Tuesday:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: QC Quizzes, Assessment Quiz, and 1-on-1 Interviews
+> > 2. Blockers: Project Start.
+> > 3. Today: Try to figure how to start, 1-on-1 Interviews, and learn something new.
 
 > Alejandro-
 > > 1. Yesterday: 1 on 1 , quiz, coding challenge 
@@ -91,9 +91,9 @@ Weds:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: QC Quizzes, Assessment Quiz, and 1-on-1 Interviews
-> > 2. Blockers: Project Start.
-> > 3. Today: Try to figure how to start, 1-on-1 Interviews, and learn something new.
+> > 1. Yesterday: 
+> > 2. Blockers: 
+> > 3. Today: 
 
 > Alejandro-
 > > 1. Yesterday: 
