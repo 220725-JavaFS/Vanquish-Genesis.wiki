@@ -4,9 +4,9 @@
 > > 2. Blockers: 
 > > 3. Today: 
 * Tuesday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: 1-on-1, Quiz, and QC. 
+> > 2. Blockers: How to Start Project.
+> > 3. Today: Figure out Project 1 and learn new lessons.
 * Wednesday:
 > > 1. Yesterday: 
 > > 2. Blockers: 
@@ -91,7 +91,7 @@ Weds:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: QC Quizzes, Assesment Quiz, and 1-on-1 Interviews
+> > 1. Yesterday: QC Quizzes, Assessment Quiz, and 1-on-1 Interviews
 > > 2. Blockers: Project Start.
 > > 3. Today: Try to figure how to start, 1-on-1 Interviews, and learn something new.
 
