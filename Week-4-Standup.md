@@ -70,9 +70,9 @@ Tuesday:
 > > 3. Today: 
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: 1 on 1 , quiz, coding challenge 
+> > 2. Blockers: N/A
+> > 3. Today: continue working on ORM 
 
 Weds:
 > Hunter-
