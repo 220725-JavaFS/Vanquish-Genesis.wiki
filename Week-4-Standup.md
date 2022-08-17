@@ -50,9 +50,9 @@
 
 Tuesday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Quizzes, QC, 1v1 interviews
+> > 2. Blockers: no blockers
+> > 3. Today: added most of the features from hello junit to project orm
 
 > Solomon-
 > > 1. Yesterday:
