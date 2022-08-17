@@ -4,7 +4,7 @@
 > > 2. Blockers: How to implement Design details.
 > > 3. Today: Quizzes, QC, and Interviews.
 * Tuesday:
-> > 1. Yesterday: 1-on-1, Quiz, and QC. 
+> > 1. Yesterday: 1-on-1, Quiz, Coding Challenges, and QC. 
 > > 2. Blockers: How to Start Project.
 > > 3. Today: Figure out Project 1 and learn new lessons.
 * Wednesday:
