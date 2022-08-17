@@ -34,9 +34,9 @@
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: created project skeleton on the orm side
+> > 2. Blockers: how to start project
+> > 3. Today:  quiz, 1 on 1's, coding challenges
 
 > Saumik-
 > > 1. Yesterday: Try to figure out how to start the project. Created a skeleton on what might be important of the design.
@@ -60,9 +60,9 @@ Tuesday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: quiz, qc, coding challenges
+> > 2. Blockers: how to start project
+> > 3. Today:  1 on 1's, learn more to start project
 
 > Saumik-
 > > 1. Yesterday: QC Quizzes, Assessment Quiz, and 1-on-1 Interviews
@@ -86,9 +86,9 @@ Weds:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: installed docker desktop, used tomcat to create webapp
+> > 2. Blockers: none
+> > 3. Today:  learn more, project work after training.
 
 > Saumik-
 > > 1. Yesterday: Learned WebApp applications.
