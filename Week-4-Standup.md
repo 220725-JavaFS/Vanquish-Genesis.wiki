@@ -91,9 +91,9 @@ Weds:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Learned WebApp applications.
+> > 2. Blockers: Trying to figure out how to connect webapp to ORM.
+> > 3. Today: Work on ORM.
 
 > Alejandro-
 > > 1. Yesterday: 
