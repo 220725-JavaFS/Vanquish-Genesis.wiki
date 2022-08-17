@@ -76,9 +76,9 @@ Tuesday:
 
 Weds:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: installed postman, docker desktop, started webapp
+> > 2. Blockers: getting webpage to load on the correct URL
+> > 3. Today: working on ORM, wepApp
 
 > Solomon-
 > > 1. Yesterday:
