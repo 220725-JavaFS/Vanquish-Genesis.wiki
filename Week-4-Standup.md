@@ -29,10 +29,9 @@
 > > 3. Today: Quizzes, QC, 1v1 interviews
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
-
+> > 1. Yesterday: Learned about JSON, and reflection
+> > 2. Blockers: Understand how to implement into project
+> > 3. Today: QC and quiz
 > Dustin-
 > > 1. Yesterday: created project skeleton on the orm side
 > > 2. Blockers: how to start project
@@ -54,10 +53,9 @@ Tuesday:
 > > 2. Blockers: no blockers
 > > 3. Today: added most of the features from hello junit to project orm
 
-> Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: worked on project and coding challenge
+> > 2. Blockers: no blockers
+> > 3. Today: 1 on 1 and lecture
 
 > Dustin-
 > > 1. Yesterday: quiz, qc, coding challenges
@@ -81,9 +79,9 @@ Weds:
 > > 3. Today: working on ORM, wepApp
 
 > Solomon-
-> > 1. Yesterday:
-> > 2. Blockers:
-> > 3. Today:
+> > 1. Yesterday: learned about http and different status codes
+> > 2. Blockers: getting used to different syntax
+> > 3. Today: work on project
 
 > Dustin-
 > > 1. Yesterday: installed docker desktop, used tomcat to create webapp
