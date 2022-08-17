@@ -24,9 +24,9 @@
 * ***Individual Standups***
 * Monday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Created skeleton of project ORM
+> > 2. Blockers: How to get beyond the basic classes
+> > 3. Today: Quizzes, QC, 1v1 interviews
 
 > Solomon-
 > > 1. Yesterday:
