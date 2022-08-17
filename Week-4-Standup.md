@@ -95,10 +95,11 @@ Weds:
 > > 2. Blockers: Trying to figure out how to connect webapp to ORM.
 > > 3. Today: Work on ORM.
 
+
 > Alejandro-
-> > 1. Yesterday: 
+> > 1. Yesterday: downloaded tomcat 9, used postman to select HTTP method (verbs)
 > > 2. Blockers: 
-> > 3. Today:
+> > 3. Today: learn how to implement Jackson library for mapping to from Object to JSON and JSON to Object
 
 Thursday:
 > Hunter-
