@@ -8,7 +8,7 @@
 > > 2. Blockers: How to Start Project.
 > > 3. Today: Figure out Project 1 and learn new lessons.
 * Wednesday:
-> > 1. Yesterday: installed docker desktop, used tomcat to create webapp
+> > 1. Yesterday: used tomcat and postman to create webapp functionality
 > > 2. Blockers: where to start on project
 > > 3. Today:  finish HelloJackson webapp.
 * Thursday:
