@@ -121,9 +121,9 @@ Thursday:
 > > 3. Today: Work on Database and ORM.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: worked on project1, using reflection on ORM
+> > 2. Blockers: N/A
+> > 3. Today: continue to implement refection and try to finish ORM by the Friday 
 
 Friday:
 > Hunter-
