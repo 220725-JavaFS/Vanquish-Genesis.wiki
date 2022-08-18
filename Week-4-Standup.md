@@ -8,9 +8,9 @@
 > > 2. Blockers: How to Start Project.
 > > 3. Today: Figure out Project 1 and learn new lessons.
 * Wednesday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: installed docker desktop, used tomcat to create webapp
+> > 2. Blockers: where to start on project
+> > 3. Today:  finish HelloJackson webapp.
 * Thursday:
 > > 1. Yesterday: 
 > > 2. Blockers: 
@@ -111,9 +111,9 @@ Thursday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: Finished HelloJackson, got my project 1 web app running like HelloJackson
+> > 2. Blockers: maven dependencies not saving, weird work around figured out.
+> > 3. Today:  would like to figure out how to connect the ORM to the web app
 
 > Saumik-
 > > 1. Yesterday: 
