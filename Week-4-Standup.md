@@ -116,9 +116,9 @@ Thursday:
 > > 3. Today:  would like to figure out how to connect the ORM to the web app
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Finished HelloJackson and Learned how to create WebApp.
+> > 2. Blockers: Need to pick up the pace on the project.
+> > 3. Today: Work on Database and ORM.
 
 > Alejandro-
 > > 1. Yesterday: 
