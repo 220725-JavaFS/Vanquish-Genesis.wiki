@@ -147,6 +147,6 @@ Friday:
 > > 3. Today: Understand the different requirements for Project 1.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Was able to use reflection to retrieve parameter type, object class name, and fields
+> > 2. Blockers: N/A 
+> > 3. Today: try to finish ORM by tonight and move into testing ORM
