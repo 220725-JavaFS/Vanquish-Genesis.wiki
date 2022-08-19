@@ -142,9 +142,9 @@ Friday:
 > > 3. Today: 
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Learned about DevOps, watched another Cohort presentation, and connected WebApp to 
+> > 2. Blockers: How to create an ORM for the WebApp.
+> > 3. Today: Understand the different requirements for Project 1.
 
 > Alejandro-
 > > 1. Yesterday: 
