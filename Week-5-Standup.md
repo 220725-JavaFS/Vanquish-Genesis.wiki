@@ -24,9 +24,9 @@
 * ***Individual Standups***
 * Monday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Finished all Crud applications for webapp
+> > 2. Blockers: no blockers
+> > 3. Today: work on JUnit testing, and packaging ORM as maven dependency
 
 > Solomon-
 > > 1. Yesterday:
