@@ -127,9 +127,9 @@ Thursday:
 
 Friday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: worked on project1, using reflection on ORM
+> > 2. Blockers: No blockers
+> > 3. Today: continue to implement refection and try to finish ORM by the Friday 
 
 > Solomon-
 > > 1. Yesterday:
