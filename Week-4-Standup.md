@@ -12,13 +12,13 @@
 > > 2. Blockers: where to start on project
 > > 3. Today:  finish HelloJackson webapp.
 * Thursday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: finish HelloJackson webapp.
+> > 2. Blockers: No blockers
+> > 3. Today: Got all Crud Functions into webapp
 * Friday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: got all crud functions into webapp
+> > 2. Blockers: No blockers
+> > 3. Today: containers, docker, servlet sessions
 
 
 * ***Individual Standups***
