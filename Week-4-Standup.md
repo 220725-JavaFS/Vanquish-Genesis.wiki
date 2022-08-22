@@ -101,9 +101,9 @@ Weds:
 
 Thursday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: finish HelloJackson webapp.
+> > 2. Blockers: no blockers
+> > 3. Today: devops CI/CD/CD, Jenkins
 
 > Solomon-
 > > 1. Yesterday:
