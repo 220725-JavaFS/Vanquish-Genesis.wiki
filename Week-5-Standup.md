@@ -1,8 +1,8 @@
 * ***Group Standups***
 * Monday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Finished CRUD for webapp
+> > 2. Blockers: Not using reflection yet
+> > 3. Today: QC, quiz, project work
 * Tuesday:
 > > 1. Yesterday: 
 > > 2. Blockers: 
