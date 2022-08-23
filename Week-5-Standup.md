@@ -4,9 +4,9 @@
 > > 2. Blockers: Not using reflection yet
 > > 3. Today: QC, quiz, project work
 * Tuesday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: QC, quiz, project work
+> > 2. Blockers: No blockers
+> > 3. Today: Package Maven as a maven dependency, reflection into SQL statement.
 * Wednesday:
 > > 1. Yesterday: 
 > > 2. Blockers: 
