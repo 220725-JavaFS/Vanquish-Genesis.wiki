@@ -70,9 +70,9 @@ Tuesday:
 > > 3. Today: 
 
 > Alejandro-
-> > 1. Yesterday: 
+> > 1. Yesterday: QC,QUIZ, work on implementing testing for ORM service layer
 > > 2. Blockers: 
-> > 3. Today:
+> > 3. Today: continue working on ORM service layer testing 
 
 Weds:
 > Hunter-
