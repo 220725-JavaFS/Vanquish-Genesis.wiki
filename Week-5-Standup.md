@@ -50,9 +50,9 @@
 
 Tuesday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Learned that I was doing reflection wrong, studied and watched videos. added minor reflection
+> > 2. Blockers: SQL statement using reflection
+> > 3. Today: Install ORM as maven dependency 
 
 > Solomon-
 > > 1. Yesterday:
