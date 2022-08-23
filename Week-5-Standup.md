@@ -44,9 +44,9 @@
 > > 3. Today: 
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: finished CRUD for ORM
+> > 2. Blockers: N/A
+> > 3. Today: QC and quiz
 
 Tuesday:
 > Hunter-
