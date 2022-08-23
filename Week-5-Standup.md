@@ -39,9 +39,9 @@
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Worked on CRUD functionalities for Project 1.
+> > 2. Blockers: doDelete not working properly.
+> > 3. Today: Work on doPatch/ doPut method for table updates, QC, and Quizzes.
 
 > Alejandro-
 > > 1. Yesterday: finished CRUD for ORM
@@ -65,9 +65,9 @@ Tuesday:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: QC, Quizzes, and Project 1.
+> > 2. Blockers: Realized that Reflection was not implemented in Project 1 yet.
+> > 3. Today: Rework Project 1 to use Reflection and then control table CRUD funstionality.
 
 > Alejandro-
 > > 1. Yesterday: QC,QUIZ, work on implementing testing for ORM service layer
