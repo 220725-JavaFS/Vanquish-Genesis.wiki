@@ -91,9 +91,9 @@ Weds:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Worked on Project 1, spoke with Ben about upcoming meeting with future client, and learned HTML and CSS.
+> > 2. Blockers: Originally with doPut method but was resolved, now with how to use reflection in Project 1.
+> > 3. Today: Meeting with Fidelity client, learn JavaScript, and work on Project 1 further.
 
 > Alejandro-
 > > 1. Yesterday: 
