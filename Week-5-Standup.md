@@ -96,9 +96,9 @@ Weds:
 > > 3. Today: Meeting with Fidelity client, learn JavaScript, and work on Project 1 further.
 
 > Alejandro-
-> > 1. Yesterday: 
+> > 1. Yesterday: worked on project 1, html and css introduction
 > > 2. Blockers: 
-> > 3. Today:
+> > 3. Today: meet and greet with Fidelity, implement mockito for orm 
 
 Thursday:
 > Hunter-
