@@ -76,9 +76,9 @@ Tuesday:
 
 Weds:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Packaged ORM as maven dependency into webapp
+> > 2. Blockers: getting ORM to work in the webapp 
+> > 3. Today: get ORM to be called correctly, JUnit testing methods
 
 > Solomon-
 > > 1. Yesterday:
