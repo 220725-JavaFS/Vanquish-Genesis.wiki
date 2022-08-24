@@ -8,9 +8,9 @@
 > > 2. Blockers: No blockers
 > > 3. Today: Package Maven as a maven dependency, reflection into SQL statement.
 * Wednesday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: HTML, CSS, Bootstrap notes and demo
+> > 2. Blockers: no blockers 
+> > 3. Today: Javascript, project work, client meeting
 * Thursday:
 > > 1. Yesterday: 
 > > 2. Blockers: 
