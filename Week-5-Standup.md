@@ -117,9 +117,9 @@ Thursday:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Worked on Project 1, had an informational sessions with Fidelity team, and learned JavaScript programming.
+> > 2. Blockers: Still trying to implement reflection into the project while using Jackson.
+> > 3. Today: Finish core programming and work on packaging afterwards.
 
 > Alejandro-
 > > 1. Yesterday: 
