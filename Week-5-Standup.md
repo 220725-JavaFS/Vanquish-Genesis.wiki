@@ -102,9 +102,9 @@ Weds:
 
 Thursday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: get ORM to be called correctly, JUnit testing methods
+> > 2. Blockers: calling the ORM methods
+> > 3. Today: Fix naming structure of ORM packages.
 
 > Solomon-
 > > 1. Yesterday:
