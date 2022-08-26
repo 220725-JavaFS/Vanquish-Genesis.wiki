@@ -34,9 +34,9 @@
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: got crud working
+> > 2. Blockers: testing, reflection
+> > 3. Today:  qc, quiz, project work
 
 > Saumik-
 > > 1. Yesterday: Worked on CRUD functionalities for Project 1.
@@ -60,9 +60,9 @@ Tuesday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: qc, quiz, project work
+> > 2. Blockers: none
+> > 3. Today:  work on testing for project
 
 > Saumik-
 > > 1. Yesterday: QC, Quizzes, and Project 1.
@@ -86,9 +86,9 @@ Weds:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: HTML, CSS, Bootstrap notes and demo, got testing functioning.
+> > 2. Blockers: testing my lists
+> > 3. Today:  implement testing on all methods, javascript, meet n greet,
 
 > Saumik-
 > > 1. Yesterday: Worked on Project 1, spoke with Ben about upcoming meeting with future client, and learned HTML and CSS.
@@ -112,9 +112,9 @@ Thursday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:  
+> > 1. Yesterday: javascript
+> > 2. Blockers: reflection
+> > 3. Today:  more javascript
 
 > Saumik-
 > > 1. Yesterday: Worked on Project 1, had an informational sessions with Fidelity team, and learned JavaScript programming.
@@ -138,9 +138,9 @@ Friday:
 > > 3. Today:
 
 > Dustin-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: got reflection working
+> > 2. Blockers: need to finish testing and reflection
+> > 3. Today: several topics to learn
 
 > Saumik-
 > > 1. Yesterday: Worked on Project 1 and learned more about JavaScript. 
