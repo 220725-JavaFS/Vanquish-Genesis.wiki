@@ -12,9 +12,9 @@
 > > 2. Blockers: no blockers 
 > > 3. Today: Javascript, project work, client meeting
 * Thursday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Meeting with Fidelity and worked on Project 1.
+> > 2. Blockers: No blockers group wise.
+> > 3. Today: Learn more JavaScript and CSS and work on Project 1.
 * Friday:
 > > 1. Yesterday: 
 > > 2. Blockers: 
