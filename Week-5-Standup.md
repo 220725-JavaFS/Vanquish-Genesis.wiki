@@ -148,6 +148,6 @@ Friday:
 > > 3. Today: Work on Project 1 to almost completion leaving only testing.
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Worked on project 1 and implemented ORM as a dependency to webapp 
+> > 2. Blockers: na
+> > 3. Today: finish webapp tonight
