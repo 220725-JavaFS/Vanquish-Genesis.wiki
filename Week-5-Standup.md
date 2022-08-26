@@ -143,9 +143,9 @@ Friday:
 > > 3. Today: 
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Worked on Project 1 and learned more about JavaScript. 
+> > 2. Blockers: Unknown on how to attached the reflection and jackson to DAOImpl and not use SQL.
+> > 3. Today: Work on Project 1 to almost completion leaving only testing.
 
 > Alejandro-
 > > 1. Yesterday: 
