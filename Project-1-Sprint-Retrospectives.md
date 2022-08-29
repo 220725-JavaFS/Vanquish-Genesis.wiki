@@ -37,10 +37,10 @@ Sprint Retrospectives
 >>
 >>Dustin
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
->>
+>>I was more organized than the last project, However I should have been constantly testing and/or deploying to ensure functionality after each step.
 * ***- What things that I tried really worked well for me during the project?*** 
->>
+>>Creating the web-app and the testing made a lot of sense to me.
 * ***- What happened during the Sprint that I didn't expect?*** 
->>
+>>I didn't expect for my WebApp to have problems accepting the ORM dependency after packaging  with maven even though everything was functioning and tests were passing.
 * ***- How can I make the next Sprint better?***
->>
+>>The next sprint will be better if I continuously test and deploy after each completed step.
