@@ -14,7 +14,7 @@ Sprint Retrospectives
 * ***- What things that I tried really worked well for me during the project?*** 
 >>What worked best for me, was the controller and services layer. I enjoyed putting in all the different ways to make it work throughout the ORM
 * ***- What happened during the Sprint that I didn't expect?*** 
->>I didnt expect to have an issue in the packacging of the ORM, but at first I had trouble getting the web app to call the ORM because of the duplicate package names
+>>I didnt expect to have an issue in the packaging of the ORM, but at first I had trouble getting the web app to call the ORM because of the duplicate package names
 * ***- How can I make the next Sprint better?***
 >> Will be more careful on the naming of things, to ensure the code is easier to follow.
 >>Saumik
