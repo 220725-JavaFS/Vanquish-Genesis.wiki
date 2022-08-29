@@ -17,7 +17,7 @@ Sprint Retrospectives
 >>I didnt expect to have an issue in the packaging of the ORM, but at first I had trouble getting the web app to call the ORM because of the duplicate package names
 * ***- How can I make the next Sprint better?***
 >> Will be more careful on the naming of things, to ensure the code is easier to follow.
-
+>>
 >>Saumik
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
 >>
