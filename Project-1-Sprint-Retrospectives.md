@@ -37,6 +37,7 @@ Sprint Retrospectives
 >> spending a lot more time in the testing phase, could have done better if I understand the full functions of mockito 
 * ***- How can I make the next Sprint better?***
 >> Try not to spend to much time on one problem and making sure other parts of the code work, for example I spent 3 nights froceing myself to understand mockito fully. I could have used that time to implement other functions and then tested last. eventually I was able to just use juint to do my testing
+>>
 >>Dustin
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
 >>I was more organized than the last project, However I should have been constantly testing and/or deploying to ensure functionality after each step.
