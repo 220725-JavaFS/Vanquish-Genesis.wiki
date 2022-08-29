@@ -1,8 +1,8 @@
 * ***Group Standups***
 * Monday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Work on Project 1 and ending information on JavaScript/ HTML/ and CSS through FullStack.
+> > 2. Blockers: Project 1 functionalities.
+> > 3. Today: Present Project 1, QC, Quizzes, and Interviews.
 * Tuesday:
 > > 1. Yesterday: 
 > > 2. Blockers: 
@@ -39,9 +39,9 @@
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Project 1 functionalities.
+> > 2. Blockers: Test Logging set up and understanding the core requirements.
+> > 3. Today: Present Project 1 and other Monday activities.
 
 > Alejandro-
 > > 1. Yesterday: 
