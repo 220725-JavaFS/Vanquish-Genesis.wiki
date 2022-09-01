@@ -96,9 +96,9 @@ Weds:
 > > 3. Today: 
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: discussed project2 with scum teams
+> > 2. Blockers: N/A
+> > 3. Today: plan out responsibility with scrum team
 
 Thursday:
 > Hunter-
@@ -122,9 +122,9 @@ Thursday:
 > > 3. Today: 
 
 > Alejandro-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: looked ahead and looked up how spring boot works
+> > 2. Blockers: N/A
+> > 3. Today: continue to plan out project
 
 Friday:
 > Hunter-
