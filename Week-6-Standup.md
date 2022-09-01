@@ -76,9 +76,9 @@ Tuesday:
 
 Weds:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: 1v1, project work
+> > 2. Blockers: none
+> > 3. Today: Angular introduction 
 
 > Solomon-
 > > 1. Yesterday:
