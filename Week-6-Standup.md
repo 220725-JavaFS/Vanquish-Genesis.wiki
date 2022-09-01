@@ -24,9 +24,9 @@
 * ***Individual Standups***
 * Monday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Work on Project 1 and ending information on JavaScript/ HTML/ and CSS through FullStack.
+> > 2. Blockers: Project 1 functionalities.
+> > 3. Today: Present Project 1, QC, Quizzes, and Interviews. 
 
 > Solomon-
 > > 1. Yesterday:
@@ -102,9 +102,9 @@ Weds:
 
 Thursday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Angular
+> > 2. Blockers: none
+> > 3. Today: More angular
 
 > Solomon-
 > > 1. Yesterday:
