@@ -4,17 +4,17 @@
 > > 2. Blockers: Project 1 functionalities.
 > > 3. Today: Present Project 1, QC, Quizzes, and Interviews.
 * Tuesday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Presented Project 1 and Interviews.
+> > 2. Blockers: No Blockers.
+> > 3. Today: Sprint Retrospectives.
 * Wednesday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Sprint Retrospectives and Get Project 2 details.
+> > 2. Blockers: How to start and separate assignments in project 2.
+> > 3. Today: Sprint Planning for Project 2 and Start Angular Lessons.
 * Thursday:
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Angular Lessons and Project 2 planning.
+> > 2. Blockers: No Blockers.
+> > 3. Today: Learn More Angular.
 * Friday:
 > > 1. Yesterday: 
 > > 2. Blockers: 
@@ -65,9 +65,9 @@ Tuesday:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Present Project 1, QC, and interviews.
+> > 2. Blockers: No Blockers.
+> > 3. Today: Continue Interviews and Sprint Retrospective.
 
 > Alejandro-
 > > 1. Yesterday: 
@@ -91,9 +91,9 @@ Weds:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Got new Project 2 Details.
+> > 2. Blockers: No Blockers. 
+> > 3. Today: Sprint Planning and learn about Angular.
 
 > Alejandro-
 > > 1. Yesterday: discussed project2 with scum teams
@@ -117,9 +117,9 @@ Thursday:
 > > 3. Today:  
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: Learned Angular and Sprint Planning for Project 2.
+> > 2. Blockers: No Blockers yet.
+> > 3. Today: Learn more Angular.
 
 > Alejandro-
 > > 1. Yesterday: looked ahead and looked up how spring boot works
