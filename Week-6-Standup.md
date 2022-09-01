@@ -50,9 +50,9 @@
 
 Tuesday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > 1. Yesterday: 1v1, QC, Project presentations
+> > 2. Blockers: none
+> > 3. Today: Built Layout of project
 
 > Solomon-
 > > 1. Yesterday:
