@@ -143,9 +143,9 @@ Friday:
 > > 3. Today: 
 
 > Saumik-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today:
+> > 1. Yesterday: Worked on Project 2 and Learned more Angular concepts.
+> > 2. Blockers: No Blockers Yet.
+> > 3. Today: Work Project 2, Learn Testing features on Front End, and Finish Angular Learning.
 
 > Alejandro-
 > > 1. Yesterday: 
