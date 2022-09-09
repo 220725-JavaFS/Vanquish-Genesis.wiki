@@ -128,9 +128,9 @@ Thursday:
 
 Friday:
 > Hunter-
-> > 1. Yesterday: 
-> > 2. Blockers: 
-> > 3. Today: 
+> > Yesterday: Got new Project 2 Details.
+> > Blockers: No Blockers.
+> > Today: Sprint Planning and learn about Angular. 
 
 > Solomon-
 > > 1. Yesterday:
