@@ -20,13 +20,13 @@ Project 2 Sprint Retrospectives
 >>
 >>Saumik
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
->>
+>> At first I was organized.
 * ***- What things that I tried really worked well for me during the project?*** 
->>
+>> When I started working on the physical profile page after getting an "AHA" moment.
 * ***- What happened during the Sprint that I didn't expect?*** 
->> 
+>> We could not get docker containerization using Jenkins.
 * ***- How can I make the next Sprint better?***
->> 
+>> Working together on each part to fully understand the flow of the project.
 >>
 >>Alejandro
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
