@@ -10,13 +10,13 @@ Project 2 Sprint Retrospectives
 * ***Individual Retrospectives***
 >>Hunter
 * ***- Was I organized in my approach to completing Sprint tasks?***
->> 
+>> Yes, we started off with a discussion on table schema. Once we figured that out, everyone was on the same page
 * ***- What things that I tried really worked well for me during the project?*** 
->>
+>> Yes, I wrote all the battle logic, and it was the first time to ever attempt a game. From my video game experience, I was able to set balanced values to have a compelling game that was not too easy or difficult.
 * ***- What happened during the Sprint that I didn't expect?*** 
->>
+>> The player information object was a challenge to pass around to all the areas of the site. 
 * ***- How can I make the next Sprint better?***
->>
+>> Better planning about the backend would have helped structure the front end, saving a lot of time waiting for communication.
 >>
 >>Saumik
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
