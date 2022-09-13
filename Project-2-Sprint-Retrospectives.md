@@ -30,13 +30,13 @@ Project 2 Sprint Retrospectives
 >>
 >>Alejandro
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
->>
+>> Yes created UML in design phase
 * ***- What things that I tried really worked well for me during the project?*** 
->>
+>> Take a break and take a step back from the code 
 * ***- What happened during the Sprint that I didn't expect?*** 
->> 
+>> got stuck on retrieving an object that had an array to the front end and not being able to get Jenkins to work
 * ***- How can I make the next Sprint better?***
->> 
+>> Get the data from the API working in the front end and being able to get technologies up and running ASAP
 >>
 >>Dustin
 * ***- Was I organized in my approach to completing Sprint tasks?*** 
